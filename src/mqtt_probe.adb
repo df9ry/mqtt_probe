@@ -2,12 +2,14 @@ with Ada.Text_IO;
 with Ada.Calendar;
 with Ada.Exceptions;
 with Ada.Directories;
+with Ada.Strings.Fixed;
 with Config; use Config;
 with mqtt;
 
 procedure MQTT_Probe is
    use Ada.Text_IO;
    use Ada.Calendar;
+   use Ada.Strings.Fixed;
 
    --  Konfigurationsdaten
    type Broker_Config is record
