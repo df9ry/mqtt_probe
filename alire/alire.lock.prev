@@ -1,0 +1,35 @@
+# THIS FILE IS GENERATED. DO NOT EDIT.
+
+[solution]
+[solution.context]
+solved = true
+[[solution.state]]
+crate = "mqttlib"
+fulfilment = "solved"
+pinned = false
+transitivity = "direct"
+versions = "~0.2.0"
+[solution.state.release]
+authors = [
+"R Srinivasan",
+]
+description = "Ada binding to the mosquitto library for MQTT"
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+maintainers = [
+"R Srinivasan <rajasrinivasan@hotmail.com>",
+]
+maintainers-logins = [
+"rajasrinivasan",
+]
+name = "mqttlib"
+tags = [
+"mqtt",
+"mosquitto",
+]
+version = "0.2.0"
+website = ""
+[solution.state.release.origin]
+commit = "4ab156ee358b739ff13dd4472db4864d08d9c116"
+subdir = "./mqttlib/"
+url = "git+https://gitlab.com/ada23/bindings/adamosquitto.git"
+

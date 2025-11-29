@@ -1,0 +1,6 @@
+dependency:ini_files=11.0.0=ffb4e5930aeaab65e44e775d2c919fe898b081585502098fed847dc4ead3cc88
+dependency:mqttlib=0.2.0=75f2db376197ed3e18bbded153bdd1ed199d10216f66b2114de840cd85c4191c
+external:LIBRARY_TYPE=default
+external:MQTT_PROBE_LIBRARY_TYPE=default
+profile:mqtt_probe=DEVELOPMENT
+switches:mqtt_probe=-Og,-fdata-sections,-ffunction-sections,-g,-gnatVa,-gnatW8,-gnatw.X,-gnatwa,-gnaty-d,-gnaty3,-gnatyA,-gnatyB,-gnatyI,-gnatyO,-gnatyS,-gnatya,-gnatyb,-gnatyc,-gnatye,-gnatyf,-gnatyh,-gnatyi,-gnatyk,-gnatyl,-gnatym,-gnatyn,-gnatyp,-gnatyr,-gnatyt,-gnatyu,-gnatyx

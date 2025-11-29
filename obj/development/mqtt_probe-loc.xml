@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<Locations >
+  <Project >
+    <file_marker column=" 10" line=" 5" >
+      <vfs_project />
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/config/mqtt_probe.conf</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 5" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/config/mqtt_probe.conf</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 7" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 5" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 7" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 7" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 5" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 5" line=" 36" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 5" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 22" line=" 4" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 9" line=" 32" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 24" line=" 8" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+    <file_marker current="true" column=" 9" line=" 32" >
+      <vfs_project>/home/tania/Workspaces/mqtt_probe/mqtt_probe.gpr</vfs_project>
+      <vfs_file>/home/tania/Workspaces/mqtt_probe/src/mqtt_probe.adb</vfs_file>
+    </file_marker>
+  </Project>
+</Locations>

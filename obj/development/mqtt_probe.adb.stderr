@@ -1,0 +1,70 @@
+mqtt_probe.adb:32:14: error: "INI_File" is undefined
+mqtt_probe.adb:32:14: error: possible misspelling of "In_File"
+mqtt_probe.adb:38:48: error: "Index" is not visible (more references follow)
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strunb.ads:655
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strunb.ads:591
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strunb.ads:528
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strunb.ads:484
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strunb.ads:431
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strunb.ads:378
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strsea.ads:363
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strsea.ads:305
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strsea.ads:248
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strsea.ads:205
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strsea.ads:158
+mqtt_probe.adb:38:48: error: non-visible declaration at a-strsea.ads:108
+mqtt_probe.adb:44:16: error: missing argument for parameter "Name" in call to "Open" declared at a-textio.ads:115
+mqtt_probe.adb:47:22: error: "Host" not declared in "Config"
+mqtt_probe.adb:48:18: error: no candidate interpretations match the actuals:
+mqtt_probe.adb:48:18: error: too many arguments in call to "Get"
+mqtt_probe.adb:48:18: error: context requires function call, found procedure name
+mqtt_probe.adb:54:22: error: "Port" not declared in "Config"
+mqtt_probe.adb:55:33: error: no candidate interpretations match the actuals:
+mqtt_probe.adb:55:33: error: too many arguments in call to "Get"
+mqtt_probe.adb:55:33: error: context requires function call, found procedure name
+mqtt_probe.adb:56:22: error: "Username" not declared in "Config"
+mqtt_probe.adb:57:18: error: no candidate interpretations match the actuals:
+mqtt_probe.adb:57:18: error: too many arguments in call to "Get"
+mqtt_probe.adb:57:18: error: context requires function call, found procedure name
+mqtt_probe.adb:61:22: error: "Password" not declared in "Config"
+mqtt_probe.adb:62:18: error: no candidate interpretations match the actuals:
+mqtt_probe.adb:62:18: error: too many arguments in call to "Get"
+mqtt_probe.adb:62:18: error: context requires function call, found procedure name
+mqtt_probe.adb:66:22: error: "Timeout" not declared in "Config"
+mqtt_probe.adb:67:34: error: no candidate interpretations match the actuals:
+mqtt_probe.adb:67:34: error: too many arguments in call to "Get"
+mqtt_probe.adb:67:34: error: context requires function call, found procedure name
+mqtt_probe.adb:70:22: error: "Retry_Count" not declared in "Config"
+mqtt_probe.adb:71:33: error: no candidate interpretations match the actuals:
+mqtt_probe.adb:71:33: error: too many arguments in call to "Get"
+mqtt_probe.adb:71:33: error: context requires function call, found procedure name
+mqtt_probe.adb:72:22: error: "Retry_Delay" not declared in "Config"
+mqtt_probe.adb:73:34: error: no candidate interpretations match the actuals:
+mqtt_probe.adb:73:34: error: too many arguments in call to "Get"
+mqtt_probe.adb:73:34: error: context requires function call, found procedure name
+mqtt_probe.adb:99:30: (style) bad casing of "mqtt" declared at mqtt.ads:11 [-gnatyr]
+mqtt_probe.adb:99:34: error: "Client" not declared in "mqtt"
+mqtt_probe.adb:104:26: (style) bad casing of "mqtt" declared at mqtt.ads:11 [-gnatyr]
+mqtt_probe.adb:104:30: error: "Client" not declared in "mqtt"
+mqtt_probe.adb:104:56: (style) bad casing of "mqtt" declared at mqtt.ads:11 [-gnatyr]
+mqtt_probe.adb:104:60: error: "Messages" not declared in "mqtt"
+mqtt_probe.adb:124:10: error: invalid prefix in selected component "Client"
+mqtt_probe.adb:131:10: error: invalid prefix in selected component "Client"
+mqtt_probe.adb:131:16: error: prefixed call is only allowed for objects of a tagged type unless -gnatX is used
+mqtt_probe.adb:151:14: error: literal out of range of type Standard.Character
+mqtt_probe.adb:154:10: error: invalid prefix in selected component "Client"
+mqtt_probe.adb:154:16: error: prefixed call is only allowed for objects of a tagged type unless -gnatX is used
+mqtt_probe.adb:161:17: error: literal out of range of type Standard.Character
+mqtt_probe.adb:194:15: error: literal out of range of type Standard.Character
+mqtt_probe.adb:195:26: error: expected type universal integer
+mqtt_probe.adb:195:26: error: found type "Standard.String"
+mqtt_probe.adb:199:18: error: literal out of range of type Standard.Character
+mqtt_probe.adb:204:07: error: "Set_Exit_Status" is undefined (more references follow)
+mqtt_probe.adb:208:26: error: expected type "Broker_Config" defined at line 13
+mqtt_probe.adb:208:26: error: found package name
+mqtt_probe.adb:211:30: error: "Retry_Count" not declared in "Config"
+mqtt_probe.adb:212:27: error: expected type "Broker_Config" defined at line 13
+mqtt_probe.adb:212:27: error: found package name
+mqtt_probe.adb:218:26: error: "Retry_Count" not declared in "Config"
+mqtt_probe.adb:219:22: error: "Retry_Delay" not declared in "Config"
+mqtt_probe.adb:224:15: error: literal out of range of type Standard.Character

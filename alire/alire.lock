@@ -1,0 +1,79 @@
+# THIS FILE IS GENERATED. DO NOT EDIT.
+
+[solution]
+[solution.context]
+solved = true
+[[solution.state]]
+crate = "ini_files"
+fulfilment = "solved"
+pinned = false
+transitivity = "direct"
+versions = "^11.0.0"
+[solution.state.release]
+authors = [
+"Rolf Ebert",
+"Gautier de Montmollin",
+]
+description = "A standalone, portable Ada package for configuration files"
+executables = [
+"test_config",
+]
+licenses = "MIT"
+long-description = "Config is an Ada package for parsing configuration files (.ini, .inf, .cfg, ...) and retrieving keys of various types. New values for single keys, or entire sections, can be set.\n\n* Standalone and unconditionally portable code.\n* Pure Ada 2005: nothing compiler- / system- specific.\n* Can be used in projects in Ada 2005, Ada 2012 and later versions of the Ada language.\n* Object oriented.\n* Tests and demos included.\n"
+maintainers = [
+"rolf.ebert.gcc@gmx.de",
+"gdemont@hotmail.com",
+]
+maintainers-logins = [
+"RREE",
+"zertovitch",
+]
+name = "ini_files"
+project-files = [
+"ini_files.gpr",
+]
+tags = [
+"ini",
+"ini-file",
+"cfg",
+"cfg-file",
+"config",
+"configuration",
+]
+version = "11.0.0"
+website = "https://sourceforge.net/p/ini-files/"
+[solution.state.release.origin]
+hashes = [
+"sha512:f46141f95d7580e8f1988bb7d08060015bb3bf3749c3525322b342a983dfa97fef779eadf5be22f855c6493323ca88d0b0d52de10a443cb933cd72a0e21f4aeb",
+]
+url = "https://sourceforge.net/projects/ini-files/files/ini-files/ini-files-11.zip"
+[[solution.state]]
+crate = "mqttlib"
+fulfilment = "solved"
+pinned = false
+transitivity = "direct"
+versions = "~0.2.0"
+[solution.state.release]
+authors = [
+"R Srinivasan",
+]
+description = "Ada binding to the mosquitto library for MQTT"
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+maintainers = [
+"R Srinivasan <rajasrinivasan@hotmail.com>",
+]
+maintainers-logins = [
+"rajasrinivasan",
+]
+name = "mqttlib"
+tags = [
+"mqtt",
+"mosquitto",
+]
+version = "0.2.0"
+website = ""
+[solution.state.release.origin]
+commit = "4ab156ee358b739ff13dd4472db4864d08d9c116"
+subdir = "./mqttlib/"
+url = "git+https://gitlab.com/ada23/bindings/adamosquitto.git"
+
